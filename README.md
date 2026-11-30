@@ -20,6 +20,10 @@
 
 ## 安装
 
+> **一键安装**：[点这里](https://github.com/httttttp/aihaoke-course-helper/releases/latest/download/aihaoke-auto-course.user.js)（需先装好 Tampermonkey）
+
+手动安装：
+
 1. 浏览器装 [Tampermonkey](https://www.tampermonkey.net/)（油猴）。
 2. 点油猴图标 → **管理面板** → **+**（新建脚本）。
 3. 全选删掉模板内容，粘贴 [`aihaoke-auto-course.user.js`](./aihaoke-auto-course.user.js) 全文，`Ctrl+S` 保存。
