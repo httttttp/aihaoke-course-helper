@@ -7,6 +7,8 @@
 // @match        *://*.aihaoke.net/*
 // @match        *://aihaoke.net/*
 // @run-at       document-idle
+// @updateURL    https://raw.githubusercontent.com/httttttp/aihaoke-course-helper/main/aihaoke-auto-course.user.js
+// @downloadURL  https://raw.githubusercontent.com/httttttp/aihaoke-course-helper/main/aihaoke-auto-course.user.js
 // @license      MIT
 // ==/UserScript==
 
